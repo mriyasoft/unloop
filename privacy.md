@@ -38,7 +38,7 @@ You decide about each one, and can withdraw it in Android's settings at any time
 
 ## Purchases
 
-Google Play processes payments. We never receive your card number. To know whether Premium is active, Unloop uses RevenueCat, Inc., in the United States, which receives a random identifier made for this purpose, your purchase history for Unloop and technical data about the device and app. It does not receive your app use, goals or limits. See [Google's privacy policy](https://policies.google.com/privacy) and [RevenueCat's privacy policy](https://www.revenuecat.com/privacy).
+Google Play processes payments. We never receive your card number. To know whether Premium is active, Unloop uses RevenueCat, Inc., in the United States, which receives a random identifier made for this purpose, your purchase history for Unloop and technical data about the device and app. From your internet address it can tell the country, but not where you are. We also see totals of these purchases, such as how many people subscribe. It does not receive your app use, goals or limits. See [Google's privacy policy](https://policies.google.com/privacy) and [RevenueCat's privacy policy](https://www.revenuecat.com/privacy).
 
 ## When you write to us
 
